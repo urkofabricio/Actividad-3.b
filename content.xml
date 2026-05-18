@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260518175937IXUZ8D</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260518175937SZH50R</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Actividad de competencia digital: Día a Día</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Se centra en la n-Deklination y el Futur I.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Urko Fabricio Fernández Astaburuga</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>&quot;Recurso Educativo Abierto (REA) diseñado para el alumnado de Alemán Nivel Intermedio B1.1 de la Escuela Oficial de Idiomas, basado en la Unidad 6 del manual Netzwerk neu B1.1.
+
+Esta Situación de Aprendizaje, titulada &apos;Zukunft und Arbeitswelt&apos;, integra el desarrollo de competencias comunicativas con el uso de herramientas digitales avanzadas. El alumnado explorará las tendencias del mercado laboral futuro y las competencias profesionales del siglo XXI, practicando estructuras gramaticales clave como el Futur I (predicciones y planes) y la n-Deklination.
+
+Como productos finales, el alumnado elaborará una infografía interactiva y un podcast, fomentando la creatividad, el trabajo colaborativo y la alfabetización mediática. El recurso está diseñado bajo los principios del DUA y alineado con los Objetivos de Desarrollo Sostenible (ODS 4 y 8).&quot;</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>de</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779113441220</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpb87wm9-ob3pronaf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividad de mediación para A1</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad de mediación para A1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad de mediación para A1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Actividad de mediación para A1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpb87wm9-ob3pronaf</odePageId>
+      <odeBlockId>block-1776196453958-2ucy7374r</odeBlockId>
+      <blockName>Información de la tarea</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpb87wm9-ob3pronaf</odePageId>
+          <odeBlockId>block-1776196453958-2ucy7374r</odeBlockId>
+          <odeIdeviceId>idevice-1776196453957-b26t8yfmw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta sesión vais a poder profundizar no sólo en el uso de la competencia digital educativa, si no también repasar y reforzar dos de los contenidos más importantes de este nivel A1: las <strong><em>Wechselpräpositionen</em> </strong>(~<em>an</em>, <em>auf</em>, <em>hinter</em>, <em>in</em>, <em>neben</em>, <em>über</em>, <em>unter</em>, <em>vor</em>, <em>zwischen</em><i>) </i>y el <em><strong>Perfekt</strong>.</em></p>
+<p>En esta sesión tiene como objetivo la elaboración de un vídeo y adjuntar al mismo la captura de pantalla con los datos a incluir:<br /></p>
+<p><img src="{{context_path}}/content/resources/mceclip4.png" /></p>
+<p></p>
+<p><strong></strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776196453957-b26t8yfmw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta sesión vais a poder profundizar no sólo en el uso de la competencia digital educativa, si no también repasar y reforzar dos de los contenidos más importantes de este nivel A1: las <strong><em>Wechselpräpositionen</em> </strong>(~<em>an</em>, <em>auf</em>, <em>hinter</em>, <em>in</em>, <em>neben</em>, <em>über</em>, <em>unter</em>, <em>vor</em>, <em>zwischen</em><i>) </i>y el <em><strong>Perfekt</strong>.</em></p>\n<p>En esta sesión tiene como objetivo la elaboración de un vídeo y adjuntar al mismo la captura de pantalla con los datos a incluir:<br /></p>\n<p><img src=\"{{context_path}}/content/resources/mceclip4.png\" /></p>\n<p></p>\n<p><strong></strong></p>","textFeedbackInput":"Feedback anzeigen","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpb87wmp-f4p5bmswk</odePageId>
+  <odeParentPageId>page-mpb87wm9-ob3pronaf</odeParentPageId>
+  <pageName>Sesión: ¿Qué haces durante el día?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión: ¿Qué haces durante el día?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión: ¿Qué haces durante el día?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesión: ¿Qué haces durante el día?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpb87wmp-f4p5bmswk</odePageId>
+      <odeBlockId>block-1778011945748-6i95s1c1g</odeBlockId>
+      <blockName>Explicación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpb87wmp-f4p5bmswk</odePageId>
+          <odeBlockId>block-1778011945748-6i95s1c1g</odeBlockId>
+          <odeIdeviceId>idevice-1778011945748-wo8e5b4d1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h5>Mi día en seis oraciones:</h5>
+<p>1. Prepara un guion sencillo con aquellas actividades que haces cotidianamente y  completándolo con tu información personal. Para ello deberás hacer uso del <em>Perfekt </em>y de las <em>Wechselpräpositionen.</em><br />Ich heiße __________________ und ich bin ______ Jahre alt.<br />Ich wohne in __________________.<br />Ich bin um ______ Uhr aufgestanden.<br />Ich bin zur Arbeit / zur Schule / zur Uni um ______ Uhr gegangen<br />Am Nachmittag __________________ (ich lerne Deutsch / ich mache Sport / ich koche…).<br />Am Abend __________________ (ich sehe Serien / ich lese / ich schlafe um ______ Uhr)</p>
+<p><span style="text-decoration: underline;">Ejemplo 1</span>: </p>
+<p><em>Heute bin ich ins Zentrum gegangen. Dann habe ich meine Tasche auf den Stuhl gelegt. Später bin ich in den Supermarkt gegangen und habe die Milch in den Kühlschrank gestellt.</em></p>
+<p><span style="text-decoration: underline;">Ejemplo 2</span>:</p>
+<p><em>Am Wochenende habe ich im Garten gesessen. Mein Hund hat neben mir gelegen. Später habe ich in der Küche gestanden und Kaffee getrunken.</em></p>
+<p>Para la evaluación puedes usar la siguiente rúbrica de autoevaluación:</p>
+<table border="1" style="width: 100%; background-color: #c2e0f4; border-color: #000000; border-style: solid;">
+<tbody>
+<tr>
+<td style="width: 20.0594%;"><strong>ºCriterios</strong><br /><br /></td>
+<td style="width: 20.0594%;"><strong>Excelente (3 puntos)</strong><br /></td>
+<td style="width: 20.0594%;"><strong>Adecuado (2 puntos)</strong></td>
+<td style="width: 20.0594%;"><strong>Básico (1 punto)</strong></td>
+<td style="width: 19.7623%;"><strong>Insuficiente (0 puntos)</strong></td>
+</tr>
+<tr>
+<td style="width: 20.0594%;">1. <span style="text-decoration: underline;">Contenido </span>(6 frases obligatorias)</td>
+<td style="width: 20.0594%;">Presenta las 6 frases completas, correctas y coherentes.<br /></td>
+<td style="width: 20.0594%;">Presenta 5 frases completas.</td>
+<td style="width: 20.0594%;">Presenta 3–4 frases o frases incompletas.</td>
+<td style="width: 19.7623%;">Presenta menos de 3 frases o contenido irrelevante.</td>
+</tr>
+<tr>
+<td style="width: 20.0594%;">2. <span style="text-decoration: underline;">Corrección lingüística</span></td>
+<td style="width: 20.0594%;">Uso correcto de estructuras A1: verbos, orden, horas, vocabulario. Sin errores graves.<br /></td>
+<td style="width: 20.0594%;">Algunos errores, pero se entiende todo.</td>
+<td style="width: 20.0594%;">Errores frecuentes que dificultan la comprensión.</td>
+<td style="width: 19.7623%;">Errores graves que impiden entender el mensaje.</td>
+</tr>
+<tr>
+<td style="width: 20.0594%;">3. <span style="text-decoration: underline;">Pronunciación y entonación</span><br /></td>
+<td style="width: 20.0594%;">Pronunciación clara, ritmo adecuado, se entiende sin esfuerzo.<br /></td>
+<td style="width: 20.0594%;">Se entiende con algún esfuerzo; ritmo algo rápido o lento.</td>
+<td style="width: 20.0594%;">Dificultad notable para entender; pronunciación poco clara.</td>
+<td style="width: 19.7623%;">No se entiende o el audio es ininteligible</td>
+</tr>
+<tr>
+<td style="width: 20.0594%;">4. <span style="text-decoration: underline;">Fluidez y comunicación</span></td>
+<td style="width: 20.0594%;">Habla continua, sin pausas largas; lectura natural.<br /></td>
+<td style="width: 20.0594%;">Alguna pausa o lectura muy evidente, pero fluido.</td>
+<td style="width: 20.0594%;">Muchas pausas, dudas o lectura entrecortada.</td>
+<td style="width: 19.7623%;">No hay fluidez; frases sueltas sin continuidad.</td>
+</tr>
+<tr>
+<td style="width: 20.0594%;">5. <span style="text-decoration: underline;">Presentación del vídeo</span></td>
+<td style="width: 20.0594%;">Vídeo estable, buena iluminación, objeto o emoji usado correctamente.<br />.</td>
+<td style="width: 20.0594%;">Vídeo estable pero sin elemento visual adicional.</td>
+<td style="width: 20.0594%;">Vídeo inestable o iluminación deficiente.</td>
+<td style="width: 19.7623%;">Vídeo muy deficiente o no cumple requisitos</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p>¡Una vez que tengas claras las ideas es hora de <strong>grabar el vídeo de apróximadamente un minuto</strong> con las intrucciones iniciales y compartírmelo!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778011945748-wo8e5b4d1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h5>Mi día en seis oraciones:</h5>\n<p>1. Prepara un guion sencillo con aquellas actividades que haces cotidianamente y  completándolo con tu información personal. Para ello deberás hacer uso del <em>Perfekt </em>y de las <em>Wechselpräpositionen.</em><br />Ich heiße __________________ und ich bin ______ Jahre alt.<br />Ich wohne in __________________.<br />Ich bin um ______ Uhr aufgestanden.<br />Ich bin zur Arbeit / zur Schule / zur Uni um ______ Uhr gegangen<br />Am Nachmittag __________________ (ich lerne Deutsch / ich mache Sport / ich koche…).<br />Am Abend __________________ (ich sehe Serien / ich lese / ich schlafe um ______ Uhr)</p>\n<p><span style=\"text-decoration: underline;\">Ejemplo 1</span>: </p>\n<p><em>Heute bin ich ins Zentrum gegangen. Dann habe ich meine Tasche auf den Stuhl gelegt. Später bin ich in den Supermarkt gegangen und habe die Milch in den Kühlschrank gestellt.</em></p>\n<p><span style=\"text-decoration: underline;\">Ejemplo 2</span>:</p>\n<p><em>Am Wochenende habe ich im Garten gesessen. Mein Hund hat neben mir gelegen. Später habe ich in der Küche gestanden und Kaffee getrunken.</em></p>\n<p>Para la evaluación puedes usar la siguiente rúbrica de autoevaluación:</p>\n<table border=\"1\" style=\"width: 100%; background-color: #c2e0f4; border-color: #000000; border-style: solid;\">\n<tbody>\n<tr>\n<td style=\"width: 20.0594%;\"><strong>ºCriterios</strong><br /><br /></td>\n<td style=\"width: 20.0594%;\"><strong>Excelente (3 puntos)</strong><br /></td>\n<td style=\"width: 20.0594%;\"><strong>Adecuado (2 puntos)</strong></td>\n<td style=\"width: 20.0594%;\"><strong>Básico (1 punto)</strong></td>\n<td style=\"width: 19.7623%;\"><strong>Insuficiente (0 puntos)</strong></td>\n</tr>\n<tr>\n<td style=\"width: 20.0594%;\">1. <span style=\"text-decoration: underline;\">Contenido </span>(6 frases obligatorias)</td>\n<td style=\"width: 20.0594%;\">Presenta las 6 frases completas, correctas y coherentes.<br /></td>\n<td style=\"width: 20.0594%;\">Presenta 5 frases completas.</td>\n<td style=\"width: 20.0594%;\">Presenta 3–4 frases o frases incompletas.</td>\n<td style=\"width: 19.7623%;\">Presenta menos de 3 frases o contenido irrelevante.</td>\n</tr>\n<tr>\n<td style=\"width: 20.0594%;\">2. <span style=\"text-decoration: underline;\">Corrección lingüística</span></td>\n<td style=\"width: 20.0594%;\">Uso correcto de estructuras A1: verbos, orden, horas, vocabulario. Sin errores graves.<br /></td>\n<td style=\"width: 20.0594%;\">Algunos errores, pero se entiende todo.</td>\n<td style=\"width: 20.0594%;\">Errores frecuentes que dificultan la comprensión.</td>\n<td style=\"width: 19.7623%;\">Errores graves que impiden entender el mensaje.</td>\n</tr>\n<tr>\n<td style=\"width: 20.0594%;\">3. <span style=\"text-decoration: underline;\">Pronunciación y entonación</span><br /></td>\n<td style=\"width: 20.0594%;\">Pronunciación clara, ritmo adecuado, se entiende sin esfuerzo.<br /></td>\n<td style=\"width: 20.0594%;\">Se entiende con algún esfuerzo; ritmo algo rápido o lento.</td>\n<td style=\"width: 20.0594%;\">Dificultad notable para entender; pronunciación poco clara.</td>\n<td style=\"width: 19.7623%;\">No se entiende o el audio es ininteligible</td>\n</tr>\n<tr>\n<td style=\"width: 20.0594%;\">4. <span style=\"text-decoration: underline;\">Fluidez y comunicación</span></td>\n<td style=\"width: 20.0594%;\">Habla continua, sin pausas largas; lectura natural.<br /></td>\n<td style=\"width: 20.0594%;\">Alguna pausa o lectura muy evidente, pero fluido.</td>\n<td style=\"width: 20.0594%;\">Muchas pausas, dudas o lectura entrecortada.</td>\n<td style=\"width: 19.7623%;\">No hay fluidez; frases sueltas sin continuidad.</td>\n</tr>\n<tr>\n<td style=\"width: 20.0594%;\">5. <span style=\"text-decoration: underline;\">Presentación del vídeo</span></td>\n<td style=\"width: 20.0594%;\">Vídeo estable, buena iluminación, objeto o emoji usado correctamente.<br />.</td>\n<td style=\"width: 20.0594%;\">Vídeo estable pero sin elemento visual adicional.</td>\n<td style=\"width: 20.0594%;\">Vídeo inestable o iluminación deficiente.</td>\n<td style=\"width: 19.7623%;\">Vídeo muy deficiente o no cumple requisitos</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p>¡Una vez que tengas claras las ideas es hora de <strong>grabar el vídeo de apróximadamente un minuto</strong> con las intrucciones iniciales y compartírmelo!</p>","textFeedbackInput":"Feedback anzeigen","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpb87wmq-7tf8ujzl5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Atribución y descarga del eXe</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atribución y descarga del eXe</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Descarga del eXe</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Atribución y descarga del eXe</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpb87wmq-7tf8ujzl5</odePageId>
+      <odeBlockId>block-1776502121548-gw27k8zw7</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpb87wmq-7tf8ujzl5</odePageId>
+          <odeBlockId>block-1776502121548-gw27k8zw7</odeBlockId>
+          <odeIdeviceId>idevice-1776502121541-lpz4hn9s2</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info" style="width: 100%; height: 133px;"><caption>Allgemeine Informationen zu dieser Bildungsressource</caption>
+<tbody>
+<tr style="height: 41px;">
+<th style="width: 20.4978%; height: 41px;">Titel</th>
+<td class="mceNonEditable exe-prop-locked" style="width: 79.5022%;"><span class="exe-prop-title">“CONCRECCIÓN CURRICULAR de la SdA” (Guía docente)</span></td>
+</tr>
+<tr style="height: 41px;">
+<th style="width: 20.4978%; height: 41px;">Urheberschaft</th>
+<td class="mceNonEditable exe-prop-locked" style="width: 79.5022%;"><span class="exe-prop-author">Urko Fabricio Fernández Astaburuga</span></td>
+</tr>
+<tr style="height: 41px;">
+<th style="width: 20.4978%; height: 41px;">Lizenz</th>
+<td class="mceNonEditable exe-prop-locked" style="width: 79.5022%;"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Dieser Inhalt wurde mit <a href="https://exelearning.net/">eXeLearning</a> erstellt, Ihrem kostenlosen und quelloffenen Editor zur Erstellung von Bildungsressourcen.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descarga el fichero .elp</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpb87wmq-7tf8ujzl5</odePageId>
+      <odeBlockId>block-1776502737933-da4bmwify</odeBlockId>
+      <blockName>Licencia Creative Commons</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpb87wmq-7tf8ujzl5</odePageId>
+          <odeBlockId>block-1776502737933-da4bmwify</odeBlockId>
+          <odeIdeviceId>idevice-1776502737931-ojdjdvinl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip0_1.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776502737931-ojdjdvinl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip0_1.png\" /></p>","textFeedbackInput":"Feedback anzeigen","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpb87wmq-7tf8ujzl5</odePageId>
+      <odeBlockId>block-1776502917248-0sepumyeq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
